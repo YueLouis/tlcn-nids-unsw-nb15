@@ -105,7 +105,11 @@ def build(root: Path = ROOT, destination: Path | None = None) -> Path:
 
     # Public hub excludes the local/offline study and review UI.
     hub = (source / 'ho-so-public.html').read_text(encoding='utf-8')
-    for token, key in (('PRIVATE_REPORTS_URL', 'reports_url'), ('PRIVATE_ROOT_URL', 'root_url')):
+    for token, key in (
+        ('PRIVATE_REPORTS_URL', 'reports_url'),
+        ('PRIVATE_FINAL_URL', 'current_final_url'),
+        ('PRIVATE_ROOT_URL', 'root_url'),
+    ):
         hub = hub.replace('{{' + token + '}}', policy[key])
     (destination / 'ho-so.html').write_text(hub, encoding='utf-8')
 

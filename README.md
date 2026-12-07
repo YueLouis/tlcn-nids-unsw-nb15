@@ -1,6 +1,16 @@
 # TLCN NIDS - UNSW-NB15
 
-**Ưu tiên cập nhật ngày 15/11/2026:** [trạng thái xử lý hồ sơ repository](docs/management/CAP_NHAT_REPO_20261115.md). Đã nhận nhận xét về repo; chưa ghi nhận duyệt hoàn tất đợt 3. Hồ sơ cá nhân đã đăng là tài liệu chuẩn bị, chưa thay bằng chứng thành viên trực tiếp phân tích hoặc tự chạy. Các bản báo cáo và ZIP đã gửi giữ nguyên.
+## Mở hồ sơ đợt 4 và báo cáo tổng
+
+- [Báo cáo rà soát ngày 07/12](https://drive.google.com/drive/folders/1AcPNs0KjJW5DuAgADmahiySQTAm87sUR) gồm PDF tổng tháng 12 (62 trang), PDF đợt 4 (68 trang), nguồn LaTeX và gói offline.
+- [Bốn phần công việc](docs/group_delivery_20261110/README.md) dẫn đến đúng nhánh và thư mục Drive của nhóm, Trâm Anh, Vương Thu và Trọng Tín. PR [#1](https://github.com/YueLouis/tlcn-nids-unsw-nb15/pull/1) tích hợp ba nhánh vào `main`.
+- [Trang demo](https://attq-nids.phttrongtin-nguyen-a46.workers.dev/) chạy trên trình duyệt. [Trang hồ sơ](https://attq-nids.phttrongtin-nguyen-a46.workers.dev/ho-so.html) dẫn tới báo cáo, mã và gói offline qua mục bàn giao.
+
+Drive yêu cầu đăng nhập bằng tài khoản đã được cấp quyền. Phần cá nhân gồm tài liệu chuẩn bị và dữ liệu trích từ kết quả chung. Kết quả tự kiểm và góp ý đọc chéo được ghi riêng sau khi từng bạn thực hiện.
+
+## Các lần bàn giao trước
+
+[Đối chiếu góp ý về kho mã ngày 15/11](docs/management/CAP_NHAT_REPO_20261115.md) ghi các thay đổi đã thực hiện và việc còn mở. Mốc và tên phiên bản ở dưới dùng để tra lại lịch sử.
 
 **Bắt đầu phần tự kiểm — cập nhật 19/11/2026:** mở [Drive tài liệu của nhóm](https://drive.google.com/drive/folders/1s5d-14RMFRqoWnEDMVtRtUSsrUeguP_z) bằng tài khoản đã được mời, hoặc đọc [hướng dẫn ba người trong repo](docs/management/TU_KIEM_CA_NHAN_20261115.md). Hướng dẫn ghi đầu vào, việc cần kiểm, tệp đầu ra và cách lưu đúng tài khoản GitHub/Drive. Từng bạn còn cần trực tiếp làm và đọc chéo.
 
@@ -20,7 +30,8 @@
 
 **Kho GitHub hiện tại:** `https://github.com/YueLouis/tlcn-nids-unsw-nb15`  
 **Nhánh làm việc chuẩn:** `main`  
-**Thư mục Drive của nhóm:** `https://drive.google.com/drive/folders/13KGqMT4NUr8JfvTpF0IEKfUDT0Dlvq5S?hl=vi`  
+**Drive bốn phần của nhóm:** [Tổng, Trâm Anh, Vương Thu, Trọng Tín](https://drive.google.com/drive/folders/1ISRWybXz0efLyH4i4XsPZTvkQhQ48meA)
+
 **Lưu ý lưu trữ:** GitHub giữ code, config và tài liệu nguồn; dataset, model, prediction và artifact nặng được giữ ở Drive dùng chung.
 
 So sánh mô hình học có giám sát và phát hiện bất thường cho hệ thống phát hiện

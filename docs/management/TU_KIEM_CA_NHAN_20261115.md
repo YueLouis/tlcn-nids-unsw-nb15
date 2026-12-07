@@ -1,10 +1,12 @@
 # Phần tự kiểm của từng thành viên
 
-Hướng dẫn ngày 15/11/2026. Ba tệp đầu ra dưới đây vẫn cần người được phân công trực tiếp thực hiện; hướng dẫn không xác nhận đã hoàn thành. Mỗi bạn bắt đầu từ một việc nhỏ, ghi phần mình hiểu và điều còn cần hỏi.
+Hướng dẫn tự kiểm theo bản báo cáo ngày 07/12/2026. Mỗi bạn mở nguồn dưới đây, tự kiểm phần được giao và ghi lại kết quả của mình.
 
-Mở [hồ sơ online](https://attq-nids.phttrongtin-nguyen-a46.workers.dev/ho-so), chọn **Phần từng người → tên mình → Việc tự kiểm**. [Bộ Drive hiện hành](https://drive.google.com/drive/folders/1s5d-14RMFRqoWnEDMVtRtUSsrUeguP_z) giữ tài liệu chung; các thư mục cá nhân vẫn dùng theo phân công tại [chỉ mục bốn phần](../group_delivery_20261110/README.md).
+Mở hai PDF trong [Drive bản rà soát 07/12](https://drive.google.com/drive/folders/1AcPNs0KjJW5DuAgADmahiySQTAm87sUR). Số trang dưới đây tính từ bìa là trang 1 trong trình xem PDF. Dùng [chỉ mục bốn phần](../group_delivery_20261110/README.md) để mở đúng nhánh GitHub và thư mục Drive của mình.
 
 ## Trâm Anh — dữ liệu
+
+Đọc bản tổng trang PDF 17–19 và 34–37, hoặc đợt 4 trang PDF 21–23 và 39–42.
 
 1. Mở [DU_LIEU_MANIFEST.json](../group_delivery_20261110/TramAnh/DU_LIEU_MANIFEST.json). Tìm số dòng và danh sách cột của hai tập, ghi key và số thực tế nhìn thấy.
 2. Đối chiếu `id`, `label`, `attack_cat` với `FORBIDDEN_FEATURES` trong [contracts.py](../../src/nids_benchmark/contracts.py) và cách chia tập ở [data.py](../../src/nids_benchmark/data.py). Giải thích vì sao giữ nhãn để chấm nhưng bỏ khỏi feature.
@@ -14,6 +16,8 @@ Tự viết `docs/evidence/dot_03/member_work/tram_anh/ANH_DU_LIEU_VA_GIOI_HAN.m
 
 ## Vương Thu — kết quả
 
+Đọc bản tổng trang PDF 20, 28–29, 32–34, hoặc đợt 4 trang PDF 24, 32 và 37–39.
+
 1. Mở [HAI_NGUONG_FPR.csv](../group_delivery_20261110/VuongThu/HAI_NGUONG_FPR.csv), tìm hai dòng CS–RF ở target 1% và 5%. Ghi đúng `recall_mean`, `fpr_mean`, tiêu đề cột và đơn vị; đây là trung bình 5 seed.
 2. Mở [NGUON_VI_DU_THU.csv](../group_delivery_20261110/VuongThu/NGUON_VI_DU_THU.csv), chọn ID 68699 hoặc 975 thuộc LR–RF–S42, target 5%. Ghi kịch bản, model, seed, target, nhãn thật, score, threshold và dự đoán. Hai ID này dùng trong CSV nguồn, không có trong preset web; phạm vi LR khác bảng CS nhiều seed phía trên.
 3. Đối chiếu [evaluation.py](../../src/nids_benchmark/evaluation.py), giải thích đánh đổi báo nhầm/bỏ sót bằng số vừa kiểm và vì sao target validation không bảo đảm FPR test giống hệt.
@@ -21,6 +25,8 @@ Tự viết `docs/evidence/dot_03/member_work/tram_anh/ANH_DU_LIEU_VA_GIOI_HAN.m
 Tự viết `docs/evidence/dot_03/member_work/vuong_thu/THU_PHAN_TICH_KET_QUA.md`. Giữ dòng nguồn đã dùng và điều chưa hiểu. Tín đọc chéo phần này; Thu đọc phần Anh.
 
 ## Trọng Tín — demo
+
+Đọc bản tổng trang PDF 19–23 và 53–58, hoặc đợt 4 trang PDF 23–27 và 59–64.
 
 1. Mở [web trình bày](https://attq-nids.phttrongtin-nguyen-a46.workers.dev/), bấm **Demo → 1 · Chọn dữ liệu**: **Chỉ Normal · xem báo động nhầm**, **CS**, **RF**, target **5%**. Bấm **Chạy suy luận**, xem bản ghi **#1** ở bước 2. Ô vị trí là thứ tự hàng, không phải ô nhập ID.
 2. Tải CSV, giữ ảnh lượt vừa chạy và ghi giờ thực hiện. Giữ nguyên dữ liệu, CS và RF; đổi target **1%**, chạy lại rồi tải CSV thứ hai. Đặt tên hai tệp theo target để tránh nhầm.
@@ -32,7 +38,7 @@ Tự viết `docs/evidence/dot_03/member_work/trong_tin/TIN_NHAT_KY_TAI_LAP.md`,
 
 - Ghi ngày thực hiện thật, đầu vào/nguồn, kết quả đối chiếu, giải thích của mình, mức hỗ trợ đã nhận và câu còn vướng. Không dùng ảnh cũ hoặc ghi đã đọc thay người khác.
 - Mỗi người dùng tài khoản của mình lưu phần tự thực hiện lên nhánh `tramanh`, `vuongthu` hoặc `trongtin` và thư mục Drive cá nhân; gửi liên kết vào Zalo nhóm. `main` giữ bản tổng hợp.
-- Đọc chéo phải chỉ được ít nhất một câu hoặc số liệu đã đối chiếu, ghi nhận xét cụ thể. Bấm sao chép/tải TXT góp ý trên web không tự tạo tệp tự kiểm hoặc hoàn tất phần cá nhân.
+- Khi đọc chéo, ghi tên PDF, số trang và câu hoặc số liệu đã đối chiếu. Dùng mục **Ôn và góp ý** trong gói offline để lưu nội dung nếu cần, rồi gửi cho nhóm.
 
 Tài liệu này do trợ lý chuẩn bị theo yêu cầu của nhóm trưởng. Báo cáo đợt 4 và tổng đã có nội dung để sử dụng; email chưa gửi. Công việc và nhận xét thật được bổ sung đúng ngày người thực hiện làm xong.
 
