@@ -64,6 +64,7 @@ class PublicPrivacyTests(unittest.TestCase):
         hub = (self.dist / 'ho-so.html').read_text(encoding='utf-8')
         self.assertIn(self.policy['round3_url'], index)
         self.assertIn(self.policy['reports_url'], hub)
+        self.assertIn(f'href="{self.policy["current_final_url"]}"', hub)
         self.assertIn(self.policy['root_url'], hub)
         self.assertNotIn('#page=', index)
         self.assertNotIn('feedback-form', hub)
