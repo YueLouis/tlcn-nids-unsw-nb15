@@ -2,6 +2,8 @@
 
 **Bộ đợt 4 và tổng:** mở [Drive bản rà soát ngày 07/12](https://drive.google.com/drive/folders/1AcPNs0KjJW5DuAgADmahiySQTAm87sUR) để xem PDF tổng tháng 12 (62 trang), PDF đợt 4 (68 trang), nguồn báo cáo và bộ offline.
 
+[Hướng dẫn tự kiểm](../management/TU_KIEM_CA_NHAN_20261115.md) chỉ số trang trong hai PDF ngày 07/12, nguồn đối chiếu và cách lưu phần mỗi bạn thực hiện.
+
 `main` là phần tổng của nhóm. Ba nhánh còn lại lưu hồ sơ theo phân công; mỗi nhánh có trang mở đầu riêng, phần chuyên môn, bảng/ảnh và gói mã kèm nguồn truy vết.
 
 ## Luồng nhánh và tích hợp
